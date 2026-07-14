@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApplicationManifest>
+    <Identity name="CustomCabinetry" version="1.0.0" />
+    <AddIn>
+        <Name>Custom Cabinetry Builder</Name>
+        <Author>JWAI</Author>
+        <Description>
+            Parametric cabinet generator with:
+            - Frameless & Face-Frame construction
+            - Blum hinge boring patterns
+            - System 32 line boring
+            - Drawer boxes (doweled, dovetailed)
+            - Drawer fronts (slab, shaker, beaded, V-groove)
+            - Handles & pulls placement
+            - Tandem & side-mount drawer slides
+        </Description>
+        <EntryPoint>CustomCabinetry.py</EntryPoint>
+        <Dependencies>
+            <Api version="2.0" />
+        </Dependencies>
+    </AddIn>
+</ApplicationManifest>
